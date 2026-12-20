@@ -4,4 +4,4 @@ Incoming Ph.D. student at **Shanghai Jiao Tong University × Shanghai Qi Zhi Ins
 
 **Loco-manipulation · System-0 control in the real world · generalizable robot foundation models**
 
-[Email](mailto:BettyOlshanyQ@gmail.com) · [GitHub](https://github.com/BB0027) · [Google Scholar](https://scholar.google.com/) · [Zhihu](https://www.zhihu.com/people/bb-26-84-68) · [Xiaohongshu](https://www.xiaohongshu.com/user/profile/65633f4f0000000008003e5e)
+[Email](mailto:BettyOlshanyQ@gmail.com) · [GitHub](https://github.com/BB0027) · [Google Scholar](https://scholar.google.com/citations?user=ShwpO8wAAAAJ&hl=en) · [Zhihu](https://www.zhihu.com/people/bb-26-84-68) · [Xiaohongshu](https://www.xiaohongshu.com/user/profile/65633f4f0000000008003e5e)
